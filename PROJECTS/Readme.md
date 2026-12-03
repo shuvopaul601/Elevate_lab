@@ -42,6 +42,8 @@ NetWatch captures packets from a chosen network interface with Scapy and extract
 
 Python 3.10+, Scapy, PyQt6, Matplotlib, SQLite.
 
+### Extract The ZIP
+
 ### Usage
 
 ```bash
@@ -77,6 +79,8 @@ Password Sentinel scores password strength with the zxcvbn pattern-aware estimat
 ### Technology
 
 Python 3.10+, PyQt6, zxcvbn, requests, SQLite.
+
+### Extract the zip
 
 ### Usage
 
